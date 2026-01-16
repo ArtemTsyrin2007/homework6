@@ -1,0 +1,14 @@
+.table-container {
+  display: flex;
+  justify-content: center;
+}
+
+.main-table {
+  width: 50%;
+  height: 400px;
+}
+
+.main-table td,
+tr {
+  border: 5px solid black;
+}
